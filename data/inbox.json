@@ -1,0 +1,17 @@
+[
+  {
+    "id": "MSG-01",
+    "type": "support_ticket",
+    "text": "Order #8841 arrived damaged. Please arrange a replacement and refund the delivery fee."
+  },
+  {
+    "id": "MSG-02",
+    "type": "sop",
+    "text": "SOP-7: All refunds over $100 require Finance approval before processing."
+  },
+  {
+    "id": "MSG-03",
+    "type": "email",
+    "text": "Can you confirm the delivery date for order #8842?"
+  }
+]
